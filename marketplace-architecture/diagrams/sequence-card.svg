@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 873" width="1120" height="873" role="img">
+<title>Карточка товара</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#176B68"/></marker></defs>
+<rect x="0" y="0" width="1120" height="873" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="32" y="46" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start">Карточка товара</text>
+<text x="32" y="73" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Данные товара, цена, отзывы и рекомендации</text>
+<rect x="21.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="112.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Web / Native</text>
+<line x1="112.0" y1="135" x2="112.0" y2="853" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="245.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="336.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Backend API</text>
+<line x1="336.0" y1="135" x2="336.0" y2="853" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="469.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="560.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Products</text>
+<line x1="560.0" y1="135" x2="560.0" y2="853" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="693.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="784.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Recs</text>
+<line x1="784.0" y1="135" x2="784.0" y2="853" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="917.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="1008.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">PostgreSQL</text>
+<line x1="1008.0" y1="135" x2="1008.0" y2="853" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="133.25" y="143" width="181.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="224.0" y="158" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">GET /products/{id}/card</text>
+<line x1="112.0" y1="169" x2="336.0" y2="169" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="376.0" y="197" width="144.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="448.0" y="212" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">getCard(productId)</text>
+<line x1="336.0" y1="223" x2="560.0" y2="223" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="622.0" y="251" width="324.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="784.0" y="266" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SELECT товар, карточку, фото и доступность</text>
+<line x1="560.0" y1="277" x2="1008.0" y2="277" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="633.25" y="305" width="301.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="784.0" y="320" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Карточка и остатки / нет карточки → 404</text>
+<line x1="1008.0" y1="331" x2="560.0" y2="331" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="618.25" y="359" width="331.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="784.0" y="374" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SELECT активные акции, комментарии и отзывы</text>
+<line x1="560.0" y1="385" x2="1008.0" y2="385" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="674.5" y="413" width="219.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="784.0" y="428" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Скидки, комментарии и отзывы</text>
+<line x1="1008.0" y1="439" x2="560.0" y2="439" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="412.0" y="477" width="296" height="28" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="560.0" y="496" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Расчёт цены по максимальной скидке</text>
+<rect x="566.25" y="521" width="211.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="672.0" y="536" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">similar(productId, limit=4)</text>
+<line x1="560.0" y1="547" x2="784.0" y2="547" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="775.25" y="575" width="241.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="896.0" y="590" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">SELECT кандидатов по категориям</text>
+<line x1="784.0" y1="601" x2="1008.0" y2="601" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="794.0" y="629" width="204.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="896.0" y="644" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Доступные товары и рейтинг</text>
+<line x1="1008.0" y1="655" x2="784.0" y2="655" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="603.75" y="683" width="136.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="672.0" y="698" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">recommendationIds</text>
+<line x1="784.0" y1="709" x2="560.0" y2="709" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="361.0" y="737" width="174.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="448.0" y="752" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">200 · карточка с ценой</text>
+<line x1="560.0" y1="763" x2="336.0" y2="763" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="140.75" y="791" width="166.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="224.0" y="806" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">200 · карточка товара</text>
+<line x1="336.0" y1="817" x2="112.0" y2="817" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+</svg>

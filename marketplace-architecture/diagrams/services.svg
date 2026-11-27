@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 705" width="1120" height="705" role="img">
+<title>Сервисы маркетплейса</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#176B68"/></marker></defs>
+<rect x="0" y="0" width="1120" height="705" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="32" y="46" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start">Сервисы маркетплейса</text>
+<text x="32" y="73" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Клиенты подключаются к Backend API. Операционные события передаются через брокер.</text>
+<rect x="290" y="90" width="224" height="42" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="402.0" y="117" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Web</text>
+<rect x="606" y="90" width="224" height="42" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="718.0" y="117" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle">UI Native</text>
+<line x1="402" y1="132" x2="402" y2="172" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<line x1="718" y1="132" x2="718" y2="172" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="560" y="155" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="middle">HTTPS / JSON</text>
+<rect x="266" y="172" width="588" height="52" rx="8" fill="#D9F0E8" stroke="#CEDBE4"/>
+<text x="560" y="204" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Backend API · Kubernetes Ingress</text>
+<line x1="560" y1="224" x2="560" y2="252" stroke="#176B68" stroke-width="1.7"/>
+<line x1="200" y1="252" x2="920" y2="252" stroke="#176B68" stroke-width="1.7"/>
+<text x="1058" y="244" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">HTTPS / JSON</text>
+<line x1="200" y1="252" x2="200" y2="271" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="32" y="272" width="336" height="224" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="49" y="304" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">APP</text>
+<text x="49" y="338" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">AUTH · Account · Seller Account</text>
+<text x="49" y="367" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Products · Recs · Feed</text>
+<text x="49" y="396" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Search · Chats · Favs</text>
+<text x="49" y="425" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Orders · Cart · Payments</text>
+<text x="49" y="454" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Notices · Analytics · Logistics</text>
+<line x1="200" y1="496" x2="200" y2="529" stroke="#176B68" stroke-width="1.7"/>
+<line x1="560" y1="252" x2="560" y2="271" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="392" y="272" width="336" height="224" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="409" y="304" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Warehouse</text>
+<text x="409" y="338" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Sorting · Processing · CRM</text>
+<text x="409" y="367" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Workers · SCAM · ProductStore</text>
+<text x="409" y="396" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">StoreSystem · Parking · Schedule</text>
+<line x1="560" y1="496" x2="560" y2="529" stroke="#176B68" stroke-width="1.7"/>
+<line x1="920" y1="252" x2="920" y2="271" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="752" y="272" width="336" height="224" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="769" y="304" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">PickUp Point</text>
+<text x="769" y="338" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">CRM · SecSystem</text>
+<text x="769" y="367" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">ProductStore · Returned</text>
+<text x="769" y="396" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Workers · Account</text>
+<text x="769" y="425" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Analytics · Documents</text>
+<line x1="920" y1="496" x2="920" y2="529" stroke="#176B68" stroke-width="1.7"/>
+<line x1="200" y1="529" x2="920" y2="529" stroke="#176B68" stroke-width="1.7"/>
+<line x1="560" y1="529" x2="560" y2="558" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="266" y="558" width="588" height="46" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="560" y="586" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Брокер событий · AMQP</text>
+<text x="32" y="646" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">PostgreSQL · TLS / SQL</text>
+<text x="32" y="672" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Выделенные роли сервисов по областям данных.</text>
+<text x="624" y="646" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start">Платёжный провайдер · HTTPS / JSON</text>
+<text x="624" y="672" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Сервис Payments отправляет запросы и принимает webhook.</text>
+</svg>

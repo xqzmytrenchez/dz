@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 817" width="1120" height="817" role="img">
+<title>Функции маркетплейса</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#176B68"/></marker></defs>
+<rect x="0" y="0" width="1120" height="817" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="32" y="46" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start">Функции маркетплейса</text>
+<text x="32" y="73" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">W — Web   ·   N — UI Native   ·   W/N — обе версии</text>
+<rect x="32" y="96" width="215" height="49" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="139.5" y="126" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Маркетплейс</text>
+<line x1="139.5" y1="145" x2="139.5" y2="746" stroke="#176B68" stroke-width="1.7"/>
+<line x1="139.5" y1="200" x2="220" y2="200" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="164" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="207" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Вход и профиль</text>
+<line x1="451" y1="200" x2="493" y2="200" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="164" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="185" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Регистрация и вход [W/N]</text>
+<text x="511" y="205" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Профиль, адреса [W/N]</text>
+<text x="511" y="225" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Достижения, лист ожидания [W/N]</text>
+<line x1="139.5" y1="291" x2="220" y2="291" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="255" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="298" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Каталог и лента</text>
+<line x1="451" y1="291" x2="493" y2="291" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="255" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="276" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Лента, поиск, карточка [W/N]</text>
+<text x="511" y="296" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Избранное [W/N]</text>
+<text x="511" y="316" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Поиск камерой [N]</text>
+<line x1="139.5" y1="382" x2="220" y2="382" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="346" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="389" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Покупка</text>
+<line x1="451" y1="382" x2="493" y2="382" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="346" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="367" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Корзина и оплата [W/N]</text>
+<text x="511" y="387" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Выбор ПВЗ, история, возврат [W/N]</text>
+<text x="511" y="407" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Показ кода получения [W/N]</text>
+<line x1="139.5" y1="473" x2="220" y2="473" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="437" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="480" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Поддержка</text>
+<line x1="451" y1="473" x2="493" y2="473" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="437" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="458" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Чат, центр уведомлений [W/N]</text>
+<text x="511" y="478" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Мобильные push [N]</text>
+<line x1="139.5" y1="564" x2="220" y2="564" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="528" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="571" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Продавец</text>
+<line x1="451" y1="564" x2="493" y2="564" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="528" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="549" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Карточки, цены и акции [W]</text>
+<text x="511" y="569" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Статистика и отчёты [W]</text>
+<line x1="139.5" y1="655" x2="220" y2="655" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="619" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="662" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Склад</text>
+<line x1="451" y1="655" x2="493" y2="655" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="619" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="640" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Приёмка, сортировка [W]</text>
+<text x="511" y="660" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Комплектация, отгрузка [W]</text>
+<text x="511" y="680" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Остатки и контроль [W]</text>
+<line x1="139.5" y1="746" x2="220" y2="746" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="220" y="710" width="231" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="237" y="753" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="start">Пункт выдачи</text>
+<line x1="451" y1="746" x2="493" y2="746" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="493" y="710" width="595" height="73" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="511" y="731" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Приёмка, выдача, возврат [W]</text>
+<text x="511" y="751" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Операционные документы [W]</text>
+<text x="511" y="771" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start">Офлайн-показ кода клиентом [N]</text>
+</svg>

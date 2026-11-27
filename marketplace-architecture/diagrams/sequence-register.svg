@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 549" width="1120" height="549" role="img">
+<title>Регистрация</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#176B68"/></marker></defs>
+<rect x="0" y="0" width="1120" height="549" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="32" y="46" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start">Регистрация</text>
+<text x="32" y="73" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Создание учётной записи и обработка дубликата</text>
+<rect x="49.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="140.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Web / Native</text>
+<line x1="140.0" y1="135" x2="140.0" y2="529" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="329.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="420.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Backend API</text>
+<line x1="420.0" y1="135" x2="420.0" y2="529" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="609.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="700.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Auth</text>
+<line x1="700.0" y1="135" x2="700.0" y2="529" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="889.0" y="96" width="182" height="37" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="980.0" y="120" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="middle">PostgreSQL</text>
+<line x1="980.0" y1="135" x2="980.0" y2="529" stroke="#CEDBE4" stroke-width="1.7" stroke-dasharray="6 5"/>
+<rect x="136.75" y="143" width="286.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="280.0" y="158" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">POST register · email, password, name</text>
+<line x1="140.0" y1="169" x2="420.0" y2="169" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="439.25" y="197" width="241.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560.0" y="212" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">register(email, password, name)</text>
+<line x1="420.0" y1="223" x2="700.0" y2="223" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="540.0" y="261" width="320" height="28" rx="8" fill="#E9F5F1" stroke="#CEDBE4"/>
+<text x="700.0" y="280" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Валидация, нормализация, хеш Argon2id</text>
+<rect x="685.5" y="305" width="309.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="840.0" y="320" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">INSERT app_user · ON CONFLICT DO NOTHING</text>
+<line x1="700.0" y1="331" x2="980.0" y2="331" stroke="#176B68" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="700.5" y="359" width="279.0" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="840.0" y="374" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">id новой строки / строка отсутствует</text>
+<line x1="980.0" y1="385" x2="700.0" y2="385" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="439.25" y="413" width="241.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560.0" y="428" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">201 {userId} / 409 EMAIL_IN_USE</text>
+<line x1="700.0" y1="439" x2="420.0" y2="439" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="159.25" y="467" width="241.5" height="19" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="280.0" y="482" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">201 {userId} / 409 EMAIL_IN_USE</text>
+<line x1="420.0" y1="493" x2="140.0" y2="493" stroke="#176B68" stroke-width="1.7" stroke-dasharray="6 5" marker-end="url(#a)"/>
+</svg>

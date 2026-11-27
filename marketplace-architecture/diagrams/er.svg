@@ -1,0 +1,378 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 2503" width="1120" height="2503" role="img">
+<title>ER-диаграмма маркетплейса</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#176B68"/></marker></defs>
+<rect x="0" y="0" width="1120" height="2503" rx="0" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="32" y="46" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start">ER-диаграмма маркетплейса</text>
+<text x="32" y="73" fill="#475972" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start">Числа у концов связи показывают кардинальность. В центре указан внешний ключ дочерней таблицы.</text>
+<text x="150" y="124" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Родительская таблица</text>
+<text x="560" y="124" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Внешний ключ</text>
+<text x="970" y="124" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="middle">Дочерняя таблица</text>
+<rect x="32" y="143" width="1056" height="40" rx="8" fill="#E9F5F1" stroke="#E9F5F1"/>
+<text x="47" y="169" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Аккаунт и персонализация</text>
+<rect x="32" y="196" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="219" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="196" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="219" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">user_profile</text>
+<line x1="268" y1="219" x2="852" y2="219" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="213" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="213" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..1</text>
+<rect x="418" y="204" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="222" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="248" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="271" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="248" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="271" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">user_address</text>
+<line x1="268" y1="271" x2="852" y2="271" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="265" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="265" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="256" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="274" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="300" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="323" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="300" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="323" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">wallet</text>
+<line x1="268" y1="323" x2="852" y2="323" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="317" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="317" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..1</text>
+<rect x="418" y="308" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="326" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="352" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="375" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="352" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="375" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">seller</text>
+<line x1="268" y1="375" x2="852" y2="375" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="369" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="369" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..1</text>
+<rect x="418" y="360" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="378" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="404" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="427" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="404" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="427" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">user_achievement</text>
+<line x1="268" y1="427" x2="852" y2="427" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="421" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="421" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="412" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="430" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="456" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="479" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">achievement</text>
+<rect x="852" y="456" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="479" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">user_achievement</text>
+<line x1="268" y1="479" x2="852" y2="479" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="473" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="473" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="464" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="482" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">achievement_id</text>
+<rect x="32" y="508" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="531" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="508" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="531" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">waitlist_item</text>
+<line x1="268" y1="531" x2="852" y2="531" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="525" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="525" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="516" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="534" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="560" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="583" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="560" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="583" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">waitlist_item</text>
+<line x1="268" y1="583" x2="852" y2="583" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="577" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="577" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="568" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="586" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="612" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="635" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="612" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="635" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">favorite</text>
+<line x1="268" y1="635" x2="852" y2="635" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="629" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="629" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="620" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="638" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="664" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="687" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="664" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="687" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">favorite</text>
+<line x1="268" y1="687" x2="852" y2="687" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="681" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="681" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="672" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="690" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="716" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="739" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="716" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="739" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">notification</text>
+<line x1="268" y1="739" x2="852" y2="739" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="733" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="733" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="724" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="742" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="768" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="791" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="768" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="791" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">user_event</text>
+<line x1="268" y1="791" x2="852" y2="791" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="785" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="785" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="776" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="794" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="820" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="843" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="820" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="843" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">user_event</text>
+<line x1="268" y1="843" x2="852" y2="843" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="837" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..1</text>
+<text x="821" y="837" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="828" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="846" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="881" width="1056" height="40" rx="8" fill="#E9F5F1" stroke="#E9F5F1"/>
+<text x="47" y="907" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Каталог и публикации</text>
+<rect x="32" y="934" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="957" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">seller</text>
+<rect x="852" y="934" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="957" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<line x1="268" y1="957" x2="852" y2="957" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="951" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="951" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="942" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="960" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">seller_id</text>
+<rect x="32" y="986" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1009" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="986" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1009" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_type_link</text>
+<line x1="268" y1="1009" x2="852" y2="1009" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1003" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1003" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="994" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1012" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="1038" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1061" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_type</text>
+<rect x="852" y="1038" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1061" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_type_link</text>
+<line x1="268" y1="1061" x2="852" y2="1061" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1055" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1055" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1046" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1064" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">type_id</text>
+<rect x="32" y="1090" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1113" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="1090" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1113" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_category</text>
+<line x1="268" y1="1113" x2="852" y2="1113" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1107" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1107" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1098" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1116" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="1142" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1165" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">category</text>
+<rect x="852" y="1142" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1165" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_category</text>
+<line x1="268" y1="1165" x2="852" y2="1165" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1159" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1159" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1150" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1168" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">category_id</text>
+<rect x="32" y="1194" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1217" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="1194" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1217" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_card</text>
+<line x1="268" y1="1217" x2="852" y2="1217" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1211" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1211" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..1</text>
+<rect x="418" y="1202" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1220" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="1246" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1269" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_card</text>
+<rect x="852" y="1246" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1269" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">card_image</text>
+<line x1="268" y1="1269" x2="852" y2="1269" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1263" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1263" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1254" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1272" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">card_id</text>
+<rect x="32" y="1298" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1321" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_card</text>
+<rect x="852" y="1298" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1321" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_comment</text>
+<line x1="268" y1="1321" x2="852" y2="1321" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1315" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1315" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1306" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1324" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">card_id</text>
+<rect x="32" y="1350" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1373" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="1350" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1373" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_comment</text>
+<line x1="268" y1="1373" x2="852" y2="1373" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1367" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1367" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1358" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1376" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="1402" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1425" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product_card</text>
+<rect x="852" y="1402" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1425" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">feedback</text>
+<line x1="268" y1="1425" x2="852" y2="1425" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1419" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1419" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1410" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1428" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">card_id</text>
+<rect x="32" y="1454" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1477" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="1454" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1477" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">feedback</text>
+<line x1="268" y1="1477" x2="852" y2="1477" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1471" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1471" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1462" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1480" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="1506" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1529" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="1506" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1529" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">promo</text>
+<line x1="268" y1="1529" x2="852" y2="1529" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1523" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1523" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1514" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1532" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="1567" width="1056" height="40" rx="8" fill="#E9F5F1" stroke="#E9F5F1"/>
+<text x="47" y="1593" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Покупка и логистика</text>
+<rect x="32" y="1620" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1643" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="1620" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1643" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">cart</text>
+<line x1="268" y1="1643" x2="852" y2="1643" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1637" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1637" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1628" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1646" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="1672" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1695" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">cart</text>
+<rect x="852" y="1672" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1695" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">cart_item</text>
+<line x1="268" y1="1695" x2="852" y2="1695" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1689" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1689" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1680" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1698" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">cart_id</text>
+<rect x="32" y="1724" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1747" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="1724" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1747" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">cart_item</text>
+<line x1="268" y1="1747" x2="852" y2="1747" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1741" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1741" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1732" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1750" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="1776" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1799" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="1776" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1799" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">customer_order</text>
+<line x1="268" y1="1799" x2="852" y2="1799" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1793" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1793" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1784" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1802" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="1828" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1851" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">pickup_point</text>
+<rect x="852" y="1828" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1851" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">customer_order</text>
+<line x1="268" y1="1851" x2="852" y2="1851" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1845" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1845" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1836" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1854" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">pickup_point_id</text>
+<rect x="32" y="1880" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1903" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">customer_order</text>
+<rect x="852" y="1880" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1903" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">order_item</text>
+<line x1="268" y1="1903" x2="852" y2="1903" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1897" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1897" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1888" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1906" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">order_id</text>
+<rect x="32" y="1932" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="1955" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="1932" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="1955" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">order_item</text>
+<line x1="268" y1="1955" x2="852" y2="1955" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="1949" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="1949" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1940" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="1958" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="1984" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2007" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">customer_order</text>
+<rect x="852" y="1984" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2007" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">payment</text>
+<line x1="268" y1="2007" x2="852" y2="2007" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2001" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2001" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="1992" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2010" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">order_id</text>
+<rect x="32" y="2036" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2059" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">warehouse</text>
+<rect x="852" y="2036" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2059" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">warehouse_stock</text>
+<line x1="268" y1="2059" x2="852" y2="2059" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2053" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2053" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2044" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2062" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">warehouse_id</text>
+<rect x="32" y="2088" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2111" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">product</text>
+<rect x="852" y="2088" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2111" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">warehouse_stock</text>
+<line x1="268" y1="2111" x2="852" y2="2111" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2105" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2105" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2096" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2114" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">product_id</text>
+<rect x="32" y="2149" width="1056" height="40" rx="8" fill="#E9F5F1" stroke="#E9F5F1"/>
+<text x="47" y="2175" fill="#176B68" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" text-anchor="start">Поддержка</text>
+<rect x="32" y="2202" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2225" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="2202" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2225" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">support_ticket</text>
+<line x1="268" y1="2225" x2="852" y2="2225" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2219" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2219" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2210" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2228" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="32" y="2254" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2277" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">customer_service</text>
+<rect x="852" y="2254" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2277" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">support_ticket</text>
+<line x1="268" y1="2277" x2="852" y2="2277" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2271" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2271" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2262" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2280" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">service_id</text>
+<rect x="32" y="2306" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2329" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">customer_order</text>
+<rect x="852" y="2306" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2329" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">support_ticket</text>
+<line x1="268" y1="2329" x2="852" y2="2329" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2323" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..1</text>
+<text x="821" y="2323" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2314" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2332" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">order_id, user_id</text>
+<rect x="32" y="2358" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2381" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">support_ticket</text>
+<rect x="852" y="2358" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2381" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">support_message</text>
+<line x1="268" y1="2381" x2="852" y2="2381" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2375" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2375" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2366" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2384" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">ticket_id</text>
+<rect x="32" y="2410" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="150" y="2433" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">app_user</text>
+<rect x="852" y="2410" width="236" height="36" rx="8" fill="white" stroke="#CEDBE4"/>
+<text x="970" y="2433" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">support_message</text>
+<line x1="268" y1="2433" x2="852" y2="2433" stroke="#176B68" stroke-width="1.7"/>
+<text x="299" y="2427" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="821" y="2427" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">0..N</text>
+<rect x="418" y="2418" width="284" height="27" rx="8" fill="#F8FAFD" stroke="#F8FAFD"/>
+<text x="560" y="2436" fill="#152540" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="middle">author_id</text>
+</svg>
